@@ -13,6 +13,6 @@
   "dependencies": {
     "@astrojs/starlight": "^0.43.1",
     "@bci-av/core": "workspace:^",
-    "astro": "^7.4.12"
+    "astro": "^7.4.13"
   }
 }
