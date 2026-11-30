@@ -46,8 +46,8 @@
     "fast-xml-parser": "^5.12.1",
     "fflate": "^0.8.3",
     "lefthook": "^2.2.2",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.42.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "svgo": "^4.1.0",
     "tsx": "^4.21.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
