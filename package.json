@@ -45,9 +45,9 @@
     "@typescript/native": "npm:typescript@^7.0.2",
     "fast-xml-parser": "^5.12.1",
     "fflate": "^0.8.4",
-    "lefthook": "^2.3.2",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "lefthook": "^2.3.3",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "svgo": "^4.1.0",
     "tsx": "^4.23.16",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
